@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2024-11-29 18:36+0000\n"
+"POT-Creation-Date: 2026-12-16 14:21-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: fr\n"
@@ -22,6 +22,12 @@ msgstr ""
 msgid "Invalid Header for DataStore"
 msgstr "En-tête invalide dans DataStore"
 
+# | msgid "" "Column name is invalid for a DataStore header.\n" "\n" " How it
+# | could be resolved:\n" " - Remove any leading underscores('_') from the
+# | column name.\n" " - Remove any leading or trailing white space from the
+# | column name.\n" " - Remove any double quotes('\"') from the column
+# name.\n"
+# | " - Make sure the column name is not blank."
 #: frictionless/canada_strings.py:6
 msgid ""
 "Column name is invalid for a DataStore header.\n"
@@ -30,6 +36,7 @@ msgid ""
 " - Remove any leading underscores('_') from the column name.\n"
 " - Remove any leading or trailing white space from the column name.\n"
 " - Remove any double quotes('\"') from the column name.\n"
+" - Remove any period ('.') from the column name.\n"
 " - Make sure the column name is not blank."
 msgstr ""
 "Le nom de la colonne est invalide comme en-tête dans DataStore.\n"
@@ -39,6 +46,7 @@ msgstr ""
 "colonne.\n"
 " - Supprimez les espaces au début et à la fin du nom de la colonne.\n"
 " - Supprimez les guillemets ('\"') du nom de la colonne.\n"
+" - Supprimez les point (« . ») du nom de la colonne.\n"
 " - Veillez à ce que le nom de la colonne soit indiqué."
 
 #: frictionless/canada_strings.py:7
@@ -1505,39 +1513,39 @@ msgstr "analyseur n'est pas ouvert ou ne nécessite pas de chargeur"
 msgid "parser is not open"
 msgstr "analyseur n'est pas ouvert"
 
-#: frictionless/system/system.py:230
+#: frictionless/system/system.py:231
 msgid "scheme \"{name}\" is not supported"
 msgstr "modèle \"{name}\" n'est pas pris en charge"
 
-#: frictionless/system/system.py:248
+#: frictionless/system/system.py:249
 msgid "format \"{name}\" is not supported"
 msgstr "format \"{name}\" n'est pas pris en charge"
 
-#: frictionless/system/system.py:285
+#: frictionless/system/system.py:286
 msgid "check type \"{type}\" is not supported"
 msgstr "type de vérification \"{type}\" n'est pas pris en charge"
 
-#: frictionless/system/system.py:295
+#: frictionless/system/system.py:296
 msgid "control type \"{type}\" is not supported"
 msgstr "type de vérification \"{type}\" n'est pas pris en charge"
 
-#: frictionless/system/system.py:309
+#: frictionless/system/system.py:310
 msgid "error type \"{type}\" is not supported"
 msgstr "type d'erreur \"{type}\" n'est pas pris en charge"
 
-#: frictionless/system/system.py:323
+#: frictionless/system/system.py:324
 msgid "field type \"{type}\" is not supported"
 msgstr "type de champ \"{type}\" n'est pas pris en charge"
 
-#: frictionless/system/system.py:333
+#: frictionless/system/system.py:334
 msgid "package type \"{type}\" is not supported"
 msgstr "type d’ensemble \"{type}\" n'est pas pris en charge"
 
-#: frictionless/system/system.py:353
+#: frictionless/system/system.py:354
 msgid "resource type \"{type}\" is not supported"
 msgstr "type de ressource \"{type}\" n'est pas pris en charge"
 
-#: frictionless/system/system.py:367
+#: frictionless/system/system.py:368
 msgid "step type \"{type}\" is not supported"
 msgstr "type d'étape \"{type}\" n'est pas pris en charge"
 
