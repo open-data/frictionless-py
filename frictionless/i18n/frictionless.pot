@@ -1,14 +1,14 @@
 # Translations template for frictionless.
-# Copyright (C) 2024 ORGANIZATION
+# Copyright (C) 2026 ORGANIZATION
 # This file is distributed under the same license as the frictionless project.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2024.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: frictionless 5.17.0\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2024-11-29 18:36+0000\n"
+"POT-Creation-Date: 2026-12-16 14:21-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,6 +29,7 @@ msgid ""
 " - Remove any leading underscores('_') from the column name.\n"
 " - Remove any leading or trailing white space from the column name.\n"
 " - Remove any double quotes('\"') from the column name.\n"
+" - Remove any period ('.') from the column name.\n"
 " - Make sure the column name is not blank."
 msgstr ""
 
@@ -1385,39 +1386,39 @@ msgstr ""
 msgid "parser is not open"
 msgstr ""
 
-#: frictionless/system/system.py:230
+#: frictionless/system/system.py:231
 msgid "scheme \"{name}\" is not supported"
 msgstr ""
 
-#: frictionless/system/system.py:248
+#: frictionless/system/system.py:249
 msgid "format \"{name}\" is not supported"
 msgstr ""
 
-#: frictionless/system/system.py:285
+#: frictionless/system/system.py:286
 msgid "check type \"{type}\" is not supported"
 msgstr ""
 
-#: frictionless/system/system.py:295
+#: frictionless/system/system.py:296
 msgid "control type \"{type}\" is not supported"
 msgstr ""
 
-#: frictionless/system/system.py:309
+#: frictionless/system/system.py:310
 msgid "error type \"{type}\" is not supported"
 msgstr ""
 
-#: frictionless/system/system.py:323
+#: frictionless/system/system.py:324
 msgid "field type \"{type}\" is not supported"
 msgstr ""
 
-#: frictionless/system/system.py:333
+#: frictionless/system/system.py:334
 msgid "package type \"{type}\" is not supported"
 msgstr ""
 
-#: frictionless/system/system.py:353
+#: frictionless/system/system.py:354
 msgid "resource type \"{type}\" is not supported"
 msgstr ""
 
-#: frictionless/system/system.py:367
+#: frictionless/system/system.py:368
 msgid "step type \"{type}\" is not supported"
 msgstr ""
 
